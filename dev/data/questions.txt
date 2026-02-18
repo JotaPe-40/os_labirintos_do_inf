@@ -1,0 +1,338 @@
+Qual é o sistema operacional mais utilizado em computadores pessoais? ... MAX_PERGUNTA SDSADAS
+3
+3
+Windows
+MacOS
+Linux
+O que significa a sigla "WWW" em relação à internet?
+4
+1
+World Wide Web
+World Wide Wizard
+World Wild West
+World Wide Wonders
+O que é um algoritmo de ordenação conhecido por ter uma complexidade de tempo de O(n log n)?
+5
+4
+Bubble Sort
+Merge Sort
+Selection Sort
+Quick Sort
+Insertion Sort
+Qual é a linguagem de programação mais utilizada para desenvolvimento de aplicativos mobile?
+4
+2
+Swift
+Java
+C#
+Kotlin
+O que é um banco de dados relacional e qual é a sua principal característica?
+4
+1
+É um tipo de banco de dados que utiliza tabelas e relacionamentos entre elas.
+É um banco de dados que armazena informações em formato não estruturado.
+É um banco de dados que não requer senha para acesso.
+É um banco de dados projetado exclusivamente para armazenar imagens.
+O que significa a sigla "HTML" em desenvolvimento web?
+5
+1
+HyperText Markup Language
+Home Tool Markup Language
+Hyperlink and Text Markup Language
+High-Level Markup Language
+Hyperlink Text Manipulation Language
+O que é um "firewall" em relação à segurança da informação?
+3
+3
+Uma barreira de segurança que protege uma rede contra tráfego não autorizado.
+Um dispositivo que impede ataques físicos em um servidor.
+Um software de backup automático.
+Qual é a unidade básica de armazenamento de dados em um computador?
+4
+2
+Bit
+Byte
+Megabyte
+Gigabyte
+O que é a inteligência artificial e como ela é aplicada na tecnologia?
+4
+3
+É uma área da ciência da computação que busca criar máquinas capazes de simular a inteligência humana.
+É uma linguagem de programação avançada usada em desenvolvimento web.
+É um tipo de software antivírus muito eficiente.
+É um conjunto de técnicas utilizadas para criptografar dados em redes de computadores.
+O que é a tecnologia "Bluetooth" e para que é utilizada?
+3
+1
+É uma tecnologia de comunicação sem fio que permite a troca de dados entre dispositivos próximos.
+É uma técnica usada para acelerar o processamento gráfico em jogos.
+É um tipo de conexão à internet por meio de fibra óptica.
+Qual é o maior país em área territorial do mundo?
+4
+1
+Rússia
+China
+Canadá
+Estados Unidos
+Quem foi o autor da obra "Romeu e Julieta"?
+4
+3
+William Shakespeare
+Miguel de Cervantes
+Jane Austen
+Charles Dickens
+Qual é o rio mais extenso do mundo?
+4
+2
+Rio Amazonas
+Rio Nilo
+Rio Yangtzé
+Rio Mississippi
+Qual é o nome da maior cordilheira do mundo?
+5
+1
+Cordilheira dos Andes
+Cordilheira do Himalaia
+Cordilheira do Atlas
+Cordilheira dos Alpes
+Cordilheira dos Apalaches
+Quem foi o líder político que lutou pela independência da África do Sul e ganhou o Prêmio Nobel da Paz?
+4
+4
+Nelson Mandela
+Mahatma Gandhi
+Martin Luther King Jr.
+Winston Churchill
+Em qual país está localizada a cidade de Machu Picchu?
+4
+3
+Peru
+México
+Colômbia
+Brasil
+Quem foi o primeiro homem a pisar na Lua?
+4
+1
+Neil Armstrong
+Buzz Aldrin
+Alan Shepard
+Yuri Gagarin
+Qual é a capital da Austrália?
+4
+2
+Camberra
+Sidney
+Melbourne
+Brisbane
+Qual é o símbolo químico do ouro?
+4
+1
+Au
+Ag
+Fe
+Cu
+Quem foi o primeiro presidente do Brasil?
+4
+1
+Deodoro da Fonseca
+Getúlio Vargas
+Juscelino Kubitschek
+Luiz Inácio Lula da Silva
+Quem pintou a Mona Lisa?
+4
+1
+Leonardo da Vinci
+Vincent van Gogh
+Pablo Picasso
+Michelangelo
+Qual é a capital da Argentina?
+4
+2
+Buenos Aires
+Santiago
+Lima
+Bogotá
+Qual é o período de tempo conhecido como "Idade Média"?
+4
+3
+Séculos V a XV
+Séculos XVI a XVIII
+Séculos XIX a XX
+Séculos XXI em diante
+Em que país nasceu o compositor Ludwig van Beethoven?
+4
+2
+Alemanha
+Áustria
+França
+Itália
+Qual é a capital da Índia?
+4
+1
+Nova Délhi
+Mumbai
+Bangalore
+Calcutá
+Quem é o autor da série de livros "Harry Potter"?
+4
+1
+J.K. Rowling
+George R.R. Martin
+J.R.R. Tolkien
+Stephen King
+O que significa a sigla "ONU"?
+4
+1
+Organização das Nações Unidas
+Organização Nacional dos Estados Unidos
+Organização Nacional das Universidades
+Organização Não Governamental das Nações Unidas
+Em qual continente está localizado o Egito?
+4
+2
+África
+Ásia
+Europa
+América do Sul
+Quem foi o cientista que formulou a teoria da gravidade?
+4
+1
+Isaac Newton
+Albert Einstein
+Galileu Galilei
+Nikola Tesla
+Qual é o maior deserto do mundo?
+4
+1
+Deserto do Saara
+Deserto de Atacama
+Deserto do Kalahari
+Deserto da Arábia
+O que é um "cookie" em relação à internet e como ele é usado?
+3
+1
+Um pequeno arquivo de texto armazenado no navegador do usuário para rastrear informações sobre suas atividades online.
+Um dispositivo de hardware que permite conectar periféricos a um computador.
+Um software de segurança usado para bloquear acesso não autorizado a um site.
+Quais são os tipos mais comuns de linguagens de programação usadas em desenvolvimento web?
+4
+4
+JavaScript
+Python
+C++
+Java
+O que é um "driver" de dispositivo e qual é a sua função em um computador?
+3
+2
+Um software que permite a comunicação entre o sistema operacional e um dispositivo de hardware específico.
+Um componente físico de hardware que controla o funcionamento de um dispositivo periférico.
+Uma ferramenta usada para realizar diagnósticos em problemas de software.
+O que é a tecnologia "blockchain" e como ela é utilizada em criptomoedas?
+3
+1
+Um sistema de registro descentralizado que garante a segurança e a transparência de transações em moedas digitais.
+Um tipo de firewall avançado usado para proteger redes de computadores contra ataques cibernéticos.
+Uma técnica de compressão de dados utilizada para reduzir o tamanho de arquivos de áudio e vídeo.
+O que é um "trojan" (cavalo de Troia) em segurança da informação?
+3
+3
+Um tipo de malware disfarçado de software legítimo, que permite acesso não autorizado a um computador.
+Um tipo de teclado virtual usado em dispositivos móveis para proteger informações sensíveis.
+Um tipo de cabo de rede que permite conexões de alta velocidade em redes locais.
+O que é um "bug" em programação de software?
+3
+1
+Um erro ou falha no código que causa um comportamento indesejado ou inesperado.
+Uma parte do código responsável por animações em páginas web.
+Uma linguagem de programação utilizada principalmente para desenvolvimento de aplicativos mobile.
+O que é um "backup" de dados e qual é a sua importância em segurança da informação?
+3
+1
+Uma cópia de segurança dos dados importantes, utilizada para restaurar informações em caso de perda ou dano.
+Um tipo de vírus de computador que se espalha rapidamente por e-mail.
+Um software usado para remover spyware de um computador.
+O que é um "IPV6" e qual é a sua diferença em relação ao "IPV4"?
+3
+3
+Um protocolo de internet que utiliza um espaço de endereçamento maior, permitindo mais dispositivos conectados à internet.
+Um sistema operacional de código aberto, conhecido por sua estabilidade e segurança.
+Uma versão anterior do protocolo de internet, utilizada principalmente em redes locais.
+O que é a tecnologia "big data" e como ela é aplicada em análise de informações?
+3
+1
+Uma abordagem que permite processar e analisar grandes volumes de dados em tempo real.
+Um dispositivo de armazenamento externo usado para fazer backup de dados importantes.
+Uma técnica de compactação de arquivos para economizar espaço em disco.
+O que é a "realidade virtual" e quais são suas aplicações em diferentes setores?
+3
+2
+Uma tecnologia que cria ambientes virtuais imersivos, utilizada em jogos, treinamento e simulações.
+Uma técnica de criptografia usada para proteger a privacidade de dados pessoais.
+Um tipo de computador que usa recursos externos para realizar tarefas complexas.
+Quem foi o líder político da luta pela independência da Índia e ganhou o Prêmio Nobel da Paz?
+4
+1
+Mahatma Gandhi
+Nelson Mandela
+Martin Luther King Jr.
+Winston Churchill
+Qual é o maior animal terrestre do mundo?
+4
+1
+Elefante africano
+Girafa
+Rinoceronte branco
+Leão
+O que é a "Declaração Universal dos Direitos Humanos" e qual é a sua importância?
+3
+1
+Um documento adotado pela Assembleia Geral das Nações Unidas, que estabelece os direitos fundamentais de todos os seres humanos.
+Um tratado internacional que define os limites das fronteiras entre países.
+Um acordo entre nações para o uso pacífico do espaço sideral.
+Em que país está localizado o Taj Mahal?
+4
+1
+Índia
+China
+Egito
+México
+Quem foi o cientista que formulou a teoria da relatividade?
+4
+1
+Albert Einstein
+Isaac Newton
+Galileu Galilei
+Nikola Tesla
+Qual é a capital da Espanha?
+4
+1
+Madri
+Barcelona
+Valência
+Sevilha
+Qual é o nome da pintora mexicana conhecida por suas obras de arte inspiradas em sua cultura e feminismo?
+4
+1
+Frida Kahlo
+Georgia O'Keeffe
+Tamara de Lempicka
+Artemisia Gentileschi
+O que é o "movimento sufragista" e qual é o seu objetivo histórico?
+3
+1
+Um movimento que lutou pelo direito das mulheres ao voto e à igualdade de direitos civis.
+Um movimento artístico que surgiu no século XX, caracterizado pela representação do cotidiano.
+Um movimento literário que valoriza a emoção e a subjetividade do autor.
+Qual é o país com a maior população do mundo?
+4
+2
+China
+Índia
+Estados Unidos
+Brasil
+O que é o "Panteão" de Roma e qual é a sua importância histórica?
+3
+1
+Um antigo templo romano dedicado aos deuses, hoje utilizado como igreja cristã.
+Um famoso teatro de ópera em Paris, França.
+Uma das Sete Maravilhas do Mundo Antigo, localizada no Egito.

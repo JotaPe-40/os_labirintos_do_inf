@@ -1,0 +1,68 @@
+Essas perguntas foram geradas pelo chatGPT!
+2
+1
+1. Sim, compreendo.
+2. Sim mas em outra opcao
+O que eh um sistema operacional?
+3
+2
+1. Software de produtividade
+2. Software de gerenciamento de hardware e software
+3. Interface entre o hardware e o usuario
+Em programacao, o que eh um loop?
+4
+4
+1. Uma estrutura de dados
+2. Um erro no codigo
+3. Um tipo de linguagem de programacao
+4. Uma sequencia de instrucoes que eh executada repetidamente
+O que significa HTML?
+5
+1
+1. HyperText Markup Language
+2. Home Tool Markup Language
+3. Hyperlink and Text Markup Language
+4. High-Level Markup Language
+5. Hyperlink Text Manipulation Language
+Qual eh a unidade basica de armazenamento em um computador?
+4
+2
+1. Bit
+2. Byte
+3. Megabyte
+4. Gigabyte
+O que eh um firewall em redes de computadores?
+4
+1
+1. Um dispositivo que impede ataques fisicos em um servidor
+2. Um servico de antivirus
+3. Uma barreira de seguranca que protege uma rede contra trafego nao autorizado
+4. Um software de backup automatico
+Qual linguagem de programacao eh frequentemente usada para desenvolvimento de aplicacoes Android?
+4
+2
+1. Swift
+2. Java
+3. C#
+4. Kotlin
+O que significa SQL em bancos de dados?
+4
+3
+1. Structured Query Language
+2. Sequential Query Language
+3. System Query Language
+4. Software Query Library
+O que eh um algoritmo de ordenacao?
+4
+3
+1. Um mehtodo para ocultar dados confidenciais
+2. Um programa que corrige erros de codigo
+3. Um conjunto de regras para organizar dados em uma ordem especifica
+4. Uma tehcnica para compactar arquivos de grande tamanho
+Qual eh o principal objetivo do desenvolvimento de software usando a metodologia "agil"?
+4
+2
+1. Reduzir a quantidade de testes de software
+2. Entregar software funcional em ciclos curtos e frequentes
+3. Minimizar o envolvimento do cliente durante o processo de desenvolvimento
+4. Priorizar a documentacao detalhada em detrimento do software em si

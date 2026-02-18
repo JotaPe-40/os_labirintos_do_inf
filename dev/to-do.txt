@@ -1,0 +1,29 @@
+
+[PARCIALMENTE FEITO]  Movimentação do jogador
+
+Temporizador por labirinto
+
+Mudar o carregamento de mapas bin
+//Array de colegas (Vector2) e IndeDoLab
+//Como remover "item" de array
+
+Verificação de coleta de item
+
+Fazer as bombas que destroem o mapa
+    - Animação das bombas -> tempo%vqtde
+
+
+[PARCIALMENTE FEITO] Modo de jogo  -> Equação pra definir a qtd de 
+    Facil 
+    Medio
+    Dificil
+
+    aumenta a qtde de professores por fase, ate limite
+    diminui qtde tempo pro fase, ate limite
+
+
+[FEITO]  IA do Professor
+    - Mapa[array de char] -> x/BLOCK_SIZE
+    - Jogador [struct] -> x e y
+
+    [FEITO] Colocar jogador na entrada do mapa
